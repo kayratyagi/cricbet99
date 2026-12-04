@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071711">
+  <title>Blog | CricBet99 — Cricket Explainers &amp; Tournament Guides</title>
+  <meta name="description" content="Cricket explainers, match stories and tournament guides from CricBet99. Rules, formats and results, written in plain English.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://website-source-code-d15f6e.netlify.app/blog">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog | CricBet99">
+  <meta property="og:description" content="Cricket explainers, match stories and tournament guides.">
+  <meta property="og:url" content="https://website-source-code-d15f6e.netlify.app/blog">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="CricBet99 home"><span class="brand-mark">C</span><span>CRICBET<span class="brand-accent">99</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#cricket">Cricket</a><a href="index.html#matches">Matches</a><a href="blog.html">Blog</a><a href="index.html#features">Features</a><a href="index.html#about">About</a><a href="index.html#faq">FAQ</a>
+      </nav>
+      <a class="nav-cta" href="index.html">Back to home <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker">BLOG / CRICKET, EXPLAINED</p>
+        <h1>Read the game<br><em>better.</em></h1>
+        <p class="page-lede">Short explainers, match stories and tournament guides. Search below, or scroll through the latest articles.</p>
+        <div class="search-row">
+          <label class="visually-hidden" for="blog-search">Search articles</label>
+          <input id="blog-search" type="search" placeholder="Search articles — try “follow-on”, “WTC” or “IPL”" autocomplete="off">
+        </div>
+      </div>
+    </section>
+    <section class="section blog-page">
+      <div class="container">
+        <div class="blog-list" id="blog-list" aria-live="polite"></div>
+        <p class="section-note" id="blog-empty" hidden>No articles match that search. Try a different word.</p>
+        <p class="section-note">Articles are updated after results are confirmed. No live-score feed is built into this site yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>CRICBET<span class="brand-accent">99</span></span></a><p>For the love of the game.</p><a href="#main" class="back-top">Back to top ↑</a></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> CricBet99. All rights reserved.</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="responsible-play.html">Responsible play</a></div></div>
+    <div class="container legal-note">18+ only where applicable. Sports and gambling laws vary by location. This informational website does not accept bets or facilitate gambling. Please participate responsibly and seek help if gambling stops being fun.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
