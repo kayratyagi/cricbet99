@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://website-source-code-d15f6e.netlify.app/sitemap.xml
